@@ -58,6 +58,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // 1. Play background soundtrack synchronously on user gesture
     if (weddingAudio) {
+      weddingAudio.volume = 0.65;
       const playPromise = weddingAudio.play();
       if (playPromise !== undefined) {
         playPromise
@@ -175,6 +176,7 @@ document.addEventListener('DOMContentLoaded', () => {
   updateMusicToggleUI(false);
 
   if (weddingAudio) {
+    weddingAudio.volume = 0.65;
     weddingAudio.addEventListener('play', () => updateMusicToggleUI(true));
     weddingAudio.addEventListener('pause', () => updateMusicToggleUI(false));
     weddingAudio.addEventListener('ended', () => updateMusicToggleUI(false));
@@ -464,8 +466,7 @@ document.addEventListener('DOMContentLoaded', () => {
       `Ceremony: ${event.title}\n` +
       `Date & Time: ${event.date} at ${event.time}\n` +
       `Venue: ${event.venue}\n` +
-      `Address: ${event.address || event.location}\n` +
-      `Dress Code: ${event.dressCode}\n\n` +
+      `Address: ${event.address || event.location}\n\n` +
       `With immense love and joy, we look forward to celebrating with you!\n` +
       `— Gaurav & Dnyaneshwari`
     );
@@ -492,7 +493,7 @@ document.addEventListener('DOMContentLoaded', () => {
       `DTSTART:${startUTC}`,
       `DTEND:${endUTC}`,
       `SUMMARY:Gaurav & Dnyaneshwari's Wedding: ${event.title}`,
-      `DESCRIPTION:${event.title} at ${event.venue}. Dress Code: ${event.dressCode}. We look forward to your gracious presence.`,
+      `DESCRIPTION:${event.title} at ${event.venue}. We look forward to your gracious presence.`,
       `LOCATION:${event.venue}, ${event.address || event.location}`,
       'STATUS:CONFIRMED',
       'END:VEVENT',
@@ -547,7 +548,6 @@ document.addEventListener('DOMContentLoaded', () => {
           <p class="venue-name">${event.venue}</p>
           ${event.address ? `<p class="venue-address">${event.address}</p>` : ''}
         </div>
-        <p class="event-dress-code">Dress: ${event.dressCode}</p>
         <div class="event-action-pills">
           <a href="${event.mapUrl}" target="_blank" rel="noopener noreferrer" class="pill-btn pill-btn-dark" aria-label="Directions to ${event.venue}">
             <span class="btn-emoji" aria-hidden="true">📍</span> Directions
@@ -594,7 +594,7 @@ document.addEventListener('DOMContentLoaded', () => {
           <div class="contact-card">
             <strong class="contact-name">${displayName}</strong>
             <a href="tel:${cleanPhone}" class="btn-tel-pill" aria-label="Call ${displayName} at ${c.phone}">
-              <span class="tel-icon" aria-hidden="true">📞</span> ${c.phone}
+              <span class="tel-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" focusable="false"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.25 1.01l-2.2 2.2z"/></svg></span> ${c.phone}
             </a>
           </div>
         `;

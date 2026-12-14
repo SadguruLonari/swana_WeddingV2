@@ -648,7 +648,7 @@ body.envelope-opened .scroll-prompt-pill {
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  padding: 38px 18px 46px 18px;
+  padding: 62px 18px 44px 18px;
   box-shadow: 0 -4px 15px rgba(0, 0, 0, 0.2), inset 0 2px 6px rgba(255, 255, 255, 0.6);
   pointer-events: none;
 }
@@ -668,7 +668,7 @@ body.envelope-opened .scroll-prompt-pill {
   text-transform: uppercase;
   color: var(--color-gold-dark);
   font-weight: 600;
-  margin-top: 18px;
+  margin-top: 26px;
   margin-bottom: 8px;
   line-height: 1.2;
 }
@@ -1702,6 +1702,15 @@ body.envelope-opened .scroll-prompt-pill {
   transform: translateY(-2px);
   box-shadow: 0 6px 14px rgba(83, 29, 40, 0.35);
   color: #FFF;
+}
+
+.tel-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #4ADE80;
+  line-height: 1;
+  flex-shrink: 0;
 }
 
 .blessing-quote {
