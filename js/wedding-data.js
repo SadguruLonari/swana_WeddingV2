@@ -11,8 +11,8 @@ const weddingData = {
     groomFirstName: 'Gaurav',
     bride: 'Dnyaneshwari Dhaktode',
     brideFirstName: 'Dnyaneshwari',
-    groomParents: 'Mr. Kailas & Mrs. Suvarna Jagtap',
-    brideParents: 'Mr. Tukaram & Mrs. Sangita Dhaktode',
+    groomParents: 'Mrs. Suvarna & Mr. Kailas Shahaji Jagtap',
+    brideParents: 'Mrs. Sangita & Mr. Tukaram Bhanudas Dhaktode',
     monogram: 'GD'
   },
 
