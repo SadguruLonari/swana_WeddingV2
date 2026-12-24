@@ -7,12 +7,12 @@
 const weddingData = {
   // Couple & Family Details
   couple: {
-    groom: 'Gaurav Jagtap',
+    groom: 'Sir',
     groomFirstName: 'Gaurav',
-    bride: 'Dnyaneshwari Dhaktode',
+    bride: 'Swarnalata behera',
     brideFirstName: 'Dnyaneshwari',
-    groomParents: 'Mrs. Suvarna & Mr. Kailas Shahaji Jagtap',
-    brideParents: 'Mrs. Sangita & Mr. Tukaram Bhanudas Dhaktode',
+    groomParents: 'Mrs.& Mr.groomParents',
+    brideParents: 'Mrs. & Mr. brideParents',
     monogram: 'GD'
   },
 
@@ -76,7 +76,7 @@ const weddingData = {
         id: 'photo-4',
         src: 'assets1/couple-4.jpg',
         caption: 'Eternal Promise',
-        alt: 'Gaurav & Dnyaneshwari celebration'
+        alt: 'swarna and kamal celebration'
       }
     ]
   },
@@ -90,8 +90,8 @@ const weddingData = {
       date: 'Friday, 19 Feb 2027',
       time: '04:00 P.M. ONWARDS',
       venue: 'Swarnangan - Niwas',
-      address: 'Adinath vasahat, Rahuri-Factory, Tal- Rahuri, Dist- Ahilyanagar, 413706',
-      location: 'Adinath vasahat, Rahuri-Factory, Tal- Rahuri, Dist- Ahilyanagar, 413706',
+      address: 'Amarapur, Shevgaon, odisha somewhere location',
+      location: 'Amarapur, Shevgaon, odisha somewhere location',
       mapUrl: 'https://maps.app.goo.gl/mBiAmAVePJid6MqQA',
       startISO: '2027-02-19T16:00:00+05:30',
       endISO: '2027-02-19T19:30:00+05:30',
@@ -104,9 +104,9 @@ const weddingData = {
       date: 'Saturday, 20 Feb 2027',
       time: '04:00 P.M. ONWARDS',
       venue: 'Shree Lawns',
-      address: 'Amarapur, Shevgaon, Maharashtra 414505',
-      location: 'Amarapur, Shevgaon, Maharashtra 414505',
-      mapUrl: 'https://www.google.com/maps/search/?api=1&query=Shree+Lawns%2C+Amarapur%2C+Shevgaon%2C+Maharashtra+414505',
+      address: 'Amarapur, Shevgaon, odisha somewhere',
+      location: 'Amarapur, Shevgaon, odisha somewhere',
+      mapUrl: 'https://maps.app.goo.gl/bSUhcEmYW7ZH34Tv9',
       startISO: '2027-02-20T16:00:00+05:30',
       endISO: '2027-02-20T19:00:00+05:30',
       icon: '💍'
@@ -114,13 +114,13 @@ const weddingData = {
     {
       id: 'haldi',
       title: 'Haldi',
-      dayDate: 'SATURDAY, 20TH FEBRUARY 2027',
-      date: 'Saturday, 20 Feb 2027',
+      dayDate: 'WEDNESDAY, 10TH FEBRUARY 2027',
+      date: 'WEDNESDAY, 10 Feb 2027',
       time: '04:00 P.M. ONWARDS',
-      venue: 'Shree Lawns',
-      address: 'Amarapur, Shevgaon, Maharashtra 414505',
-      location: 'Amarapur, Shevgaon, Maharashtra 414505',
-      mapUrl: 'https://www.google.com/maps/search/?api=1&query=Shree+Lawns%2C+Amarapur%2C+Shevgaon%2C+Maharashtra+414505',
+      venue: 'Even i also Dont know which Lawns',
+      address: 'Amarapur, Shevgaon, odisha somewhere',
+      location: 'Amarapur, Shevgaon, odisha somewhere',
+      mapUrl: 'https://maps.app.goo.gl/bSUhcEmYW7ZH34Tv9',
       startISO: '2027-02-20T16:00:00+05:30',
       endISO: '2027-02-20T19:30:00+05:30',
       icon: '🌼'
@@ -128,13 +128,13 @@ const weddingData = {
     {
       id: 'marriage',
       title: 'Wedding',
-      dayDate: 'SUNDAY, 21ST FEBRUARY 2027',
-      date: 'Sunday, 21 Feb 2027',
+      dayDate: 'THURSDAY, 11ST FEBRUARY 2027',
+      date: 'Thurday, 11 Feb 2027',
       time: '01:30 P.M. ONWARDS',
-      venue: 'Shree Lawns',
-      address: 'Amarapur, Shevgaon, Maharashtra 414505',
-      location: 'Amarapur, Shevgaon, Maharashtra 414505',
-      mapUrl: 'https://www.google.com/maps/search/?api=1&query=Shree+Lawns%2C+Amarapur%2C+Shevgaon%2C+Maharashtra+414505',
+      venue: 'Even i also Dont know which Lawns Lawns',
+      address: 'Amarapur, Shevgaon, odisha somewhere',
+      location: 'Amarapur, Shevgaon, odisha somewhere',
+      mapUrl: 'https://maps.app.goo.gl/bSUhcEmYW7ZH34Tv9',
       startISO: '2027-02-21T13:30:00+05:30',
       endISO: '2027-02-21T18:30:00+05:30',
       icon: '🌸'
@@ -144,8 +144,8 @@ const weddingData = {
   // Groom's Family Contacts
   contact: [
     {
-      name: 'Mr. Kailas Jagtap',
-      phone: '+91 94047 83853',
+      name: 'Mr. moni',
+      phone: '+91 76870 32629',
       role: "Groom's Family"
     },
     {
