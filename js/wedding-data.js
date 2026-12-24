@@ -1,6 +1,6 @@
 /**
  * Wedding Invitation Data Configuration
- * Gaurav & Dnyaneshwari | Sunday, 21 February 2027
+ * Kamal & Swarna | THURSDAY, 11 February 2027
  * Theme: Luxury Royal Indian Wedding Invitation
  */
 
@@ -8,9 +8,9 @@ const weddingData = {
   // Couple & Family Details
   couple: {
     groom: 'Sir',
-    groomFirstName: 'Gaurav',
+    groomFirstName: 'kamal',
     bride: 'Swarnalata behera',
-    brideFirstName: 'Dnyaneshwari',
+    brideFirstName: 'Swarnalata',
     groomParents: 'Mrs.& Mr.groomParents',
     brideParents: 'Mrs. & Mr. brideParents',
     monogram: 'GD'
@@ -22,14 +22,14 @@ const weddingData = {
   invocationIntro: 'WITH THE BLESSINGS OF LORD GANESHA',
 
   // Formal Invitation Headings
-  invitationHeading: 'The Jagtap & Dhaktode families',
+  invitationHeading: 'The kamal and swarna both families',
   invitationSubheading: 'request the pleasure of your company as their children exchange vows in the company of those they hold dear.',
 
   // Main Wedding Date (ISO format with timezone offset +05:30 IST)
-  weddingDate: '2027-02-21T13:30:00+05:30',
-  weddingDateFormatted: 'Sunday, 21 February 2027',
-  venueCity: 'Amarapur, Shevgaon, Maharashtra 414505',
-  hashtag: '#GauravWedsDnyaneshwari',
+  weddingDate: '2027-02-11T13:30:00+05:30',
+  weddingDateFormatted: 'THURSDAY, 11 February 2027',
+  venueCity: Amarapur, Shevgaon, odisha somewhere ',
+  hashtag: '#KamalWedsSwarna',
 
   // Background Audio Configuration
   audio: {
@@ -41,8 +41,8 @@ const weddingData = {
   scratchCard: {
     badge: 'A LITTLE SURPRISE',
     title: 'SAVE THE DATE',
-    day: 'SUNDAY',
-    dateNumber: '21',
+    day: 'THURSDAY',
+    dateNumber: '11',
     monthYear: 'FEBRUARY · 2027',
     location: 'Amarapur, Shevgaon, Maharashtra',
     scratchText: '✦ SCRATCH TO REVEAL ✦',
@@ -58,7 +58,7 @@ const weddingData = {
         id: 'photo-1',
         src: 'assets1/couple-1.jpg',
         caption: 'Shared Joy',
-        alt: 'Gaurav & Dnyaneshwari shared joy'
+        alt: 'Kamal & Swarna shared joy'
       },
       {
         id: 'photo-2',
@@ -81,7 +81,7 @@ const weddingData = {
     ]
   },
 
-  // Exactly 4 Ceremonies: Mehndi (19 Feb), Engagement (20 Feb), Haldi (20 Feb), Wedding (21 Feb)
+  // Exactly 4 Ceremonies: Mehndi (19 Feb), Engagement (20 Feb), Haldi (20 Feb), Wedding (11 Feb)
   events: [
     {
       id: 'mehndi',
@@ -89,7 +89,7 @@ const weddingData = {
       dayDate: 'FRIDAY, 19TH FEBRUARY 2027',
       date: 'Friday, 19 Feb 2027',
       time: '04:00 P.M. ONWARDS',
-      venue: 'Swarnangan - Niwas',
+      venue: 'Swarna house or - Niwas',
       address: 'Amarapur, Shevgaon, odisha somewhere location',
       location: 'Amarapur, Shevgaon, odisha somewhere location',
       mapUrl: 'https://maps.app.goo.gl/mBiAmAVePJid6MqQA',
@@ -100,8 +100,8 @@ const weddingData = {
     {
       id: 'engagement',
       title: 'Engagement',
-      dayDate: 'SATURDAY, 20TH FEBRUARY 2027',
-      date: 'Saturday, 20 Feb 2027',
+      dayDate: 'WEDNESDAY, 10TH FEBRUARY 2027',
+      date: 'WEDNESDAY, 10 Feb 2027',
       time: '04:00 P.M. ONWARDS',
       venue: 'Shree Lawns',
       address: 'Amarapur, Shevgaon, odisha somewhere',
@@ -135,8 +135,8 @@ const weddingData = {
       address: 'Amarapur, Shevgaon, odisha somewhere',
       location: 'Amarapur, Shevgaon, odisha somewhere',
       mapUrl: 'https://maps.app.goo.gl/bSUhcEmYW7ZH34Tv9',
-      startISO: '2027-02-21T13:30:00+05:30',
-      endISO: '2027-02-21T18:30:00+05:30',
+      startISO: '2027-02-11T13:30:00+05:30',
+      endISO: '2027-02-11T18:30:00+05:30',
       icon: '🌸'
     }
   ],
@@ -149,8 +149,8 @@ const weddingData = {
       role: "Groom's Family"
     },
     {
-      name: 'Mr. Sanket Jagtap',
-      phone: '+91 96657 56603',
+      name: 'Mr. xyz',
+      phone: '+91 sakalala bum bum',
       role: "Groom's Family"
     }
   ],
