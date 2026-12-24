@@ -1,12 +1,12 @@
-# Gaurav & Dnyaneshwari — Wedding Invitation
+# kamal and swarna — Wedding Invitation
 
-An interactive, mobile-first Indian wedding invitation website for **Gaurav Jagtap & Dnyaneshwari Dhaktode**.
+An interactive, mobile-first Indian wedding invitation website for **kamal and swarna**.
 
 ## Included Files
 - `index.html` — Main website markup with Open Graph meta tags and favicon links.
 - `css/` — Styles and animations for 3D envelope unfolding, scratch card, and floating petals.
 - `js/` — Interactive logic and isolated data (`js/wedding-data.js`).
-- `assets1/` — High-resolution artwork, royal GD monogram favicons, and soundtrack (`vaaroon.m4a`).
+- `assets1/` — High-resolution artwork, royal ks monogram favicons, and soundtrack (`vaaroon.m4a`).
 
 ## How to Customize
 1. Open `js/wedding-data.js` to change any text, dates, venues, or timings.
